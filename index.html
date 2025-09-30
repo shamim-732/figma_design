@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="w-full sticky top-0 left-0 bg-white shadow-md z-50">
+  <div class="container mx-auto">
+    <div class="drawer drawer-start">
+      <!-- Drawer Toggle -->
+      <input id="my-drawer-3" type="checkbox" class="drawer-toggle" />
+
+      <!-- Navbar -->
+      <div class="drawer-content flex flex-col">
+        <div class="navbar justify-between">
+          <!-- Logo -->
+          <div class="flex gap-3 items-center">
+            <img src="/image/1S-UnoSicurezza-Logo-H 1.png" class="h-10 sm:h-12" alt="Logo">
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden lg:block font-medium text-gray-700">
+            <ul class="flex space-x-6 items-center">
+              <li><a href="#" class="hover:text-green-600 text-green-600">Home</a></li>
+
+              <!-- Dropdown (Servizi) -->
+              <li class="dropdown  relative">
+                <label tabindex="0" class="cursor-pointer flex items-center hover:text-green-600">
+                  Servizi
+                  <svg class="w-4 h-4 ml-1 transition-transform duration-300 group-hover:rotate-180"
+                    fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                </label>
+                <ul tabindex="0"
+                  class="menu dropdown-content bg-white rounded-md shadow-lg w-40 mt-2 transition-all duration-300 ease-in-out">
+                  <li><a class="hover:bg-green-50 hover:text-green-600">Submenu 1</a></li>
+                  <li><a class="hover:bg-green-50 hover:text-green-600">Submenu 2</a></li>
+                </ul>
+              </li>
+
+              <li><a href="#" class="hover:text-green-600">Formazione</a></li>
+              <li><a href="#" class="hover:text-green-600">Chi siamo</a></li>
+              <li><a href="#" class="hover:text-green-600">Collabora con noi</a></li>
+              <li><a href="#" class="hover:text-green-600">Contattaci</a></li>
+            </ul>
+          </div>
+
+          <!-- Desktop Button -->
+          <div class="hidden lg:block">
+            <button
+              class="bg-green-400 text-white px-5 py-2 rounded-full hover:bg-green-500 transition">
+              E-Learning
+            </button>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <div class="lg:hidden">
+            <label for="my-drawer-3" class="btn btn-ghost btn-square">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                class="h-6 w-6 stroke-current">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Sidebar -->
+      <div class="drawer-side top-16">
+        <label for="my-drawer-3" class="drawer-overlay"></label>
+        <ul class="menu p-6 w-64 min-h-full bg-gray-100 font-semibold text-lg space-y-4">
+          <li><a href="#" class="hover:text-green-600">Home</a></li>
+
+          <!-- Dropdown inside Sidebar -->
+          <li>
+            <details>
+              <summary class="cursor-pointer">Servizi</summary>
+              <ul class="p-2">
+                <li><a>Submenu 1</a></li>
+                <li><a>Submenu 2</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li><a href="#" class="hover:text-green-600">Formazione</a></li>
+          <li><a href="#" class="hover:text-green-600">Chi siamo</a></li>
+          <li><a href="#" class="hover:text-green-600">Collabora con noi</a></li>
+          <li><a href="#" class="hover:text-green-600">Contattaci</a></li>
+
+          <!-- Sidebar Button -->
+          <li>
+            <button
+              class="bg-green-400 text-white px-5 py-2 rounded-full hover:bg-green-500 transition w-full">
+              E-Learning
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+    <!-- hero section  -->
+    <section class="py-2 ">
+        <div class="container  mx-auto px-4">
+            <div class="flex flex-col-reverse  lg:flex-row justify-between items-center gap-8">
+                <!-- left content -->
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-4">
+                        UnoSicurezza
+                    </h1>
+                    <p class="text-lg sm:text-xl font-semibold text-gray-700 mb-6"> Ogni nuova competenza è un passo
+                        avanti verso il successo.</p>
+                    <p class="text-gray-600 mb-8 max-w-lg mx-auto lg:mx-0">
+                        Essere in regola con la sicurezza significa proteggere il bene più prezioso:
+                        le persone che contribuiscono al successo della tua azienda. Affidati a noi.
+                    </p>
+
+                    <button class="bg-green-400 text-white px-6 py-3 rounded-full hover:bg-green-500 transition">
+                        ESpolora i nostri servizi
+                    </button>
+                </div>
+                <!-- right content -->
+                <div class="lg:w-1/2">
+                    <img src="/image//Screenshot 2025-09-29 114312.png" alt=""
+                        class="w-full max-w-md mx-auto lg:max-w-full">
+                </div>
+
+            </div>
+    </section>
+
+    <!-- Card Section -->
+    <section class="py-2 md:py-3">
+        <div class="container mx-auto px-4">
+
+
+            <div class=" mx-auto">
+                <h2 class="text-2xl font-bold mb-6 text-center lg:text-left">
+                    ESPLORA IL NOSTRO CATALOGO CORSI
+                </h2>
+
+                <!-- Swiper -->
+                <div class="swiper mySwiper w-full">
+                    <div class="swiper-wrapper">
+
+                        <!-- Card 1 -->
+                        <div class="swiper-slide flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
+                                <figure class="w-full overflow-hidden">
+                                    <img src="/image/Image (3).png" alt="Corso 6"
+                                        class="w-full  object-cover transition-transform duration-300 hover:scale-105">
+                                </figure>
+                                <div class="p-5">
+                                    <h2 class="text-xl font-bold text-gray-900 mb-2">Corso DPI</h2>
+                                    <p class="text-sm text-gray-600 mb-4 h-16 overflow-hidden">
+                                        Formazione sull’uso corretto dei Dispositivi di Protezione Individuale...
+                                    </p>
+
+                                    <div
+                                        class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 space-y-2 md:space-y-0">
+                                        <div class="flex items-center text-sm">
+                                            <span class="text-yellow-400 mr-1">★★★<span
+                                                    class="text-gray-300">★★</span></span>
+                                            <span class="text-gray-600 font-semibold">3.9</span>
+                                            <span class="text-gray-500 ml-1">(930)</span>
+                                        </div>
+                                        <div class="text-lg font-bold">
+                                            <span class="text-gray-400 line-through mr-1 text-sm">90,00 €</span>
+                                            <span class="text-green-600">60,00 €</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                                        <button
+                                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-full">Iscriviti
+                                            Ora</button>
+                                        <button
+                                            class="flex-1 border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-full">Dettagli</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="swiper-slide flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
+                                <figure class="w-full overflow-hidden">
+                                    <img src="/image/Image (3).png" alt="Corso 6"
+                                        class="w-full  object-cover transition-transform duration-300 hover:scale-105">
+                                </figure>
+                                <div class="p-5">
+                                    <h2 class="text-xl font-bold text-gray-900 mb-2">Corso DPI</h2>
+                                    <p class="text-sm text-gray-600 mb-4 h-16 overflow-hidden">
+                                        Formazione sull’uso corretto dei Dispositivi di Protezione Individuale...
+                                    </p>
+
+                                    <div
+                                        class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 space-y-2 md:space-y-0">
+                                        <div class="flex items-center text-sm">
+                                            <span class="text-yellow-400 mr-1">★★★<span
+                                                    class="text-gray-300">★★</span></span>
+                                            <span class="text-gray-600 font-semibold">3.9</span>
+                                            <span class="text-gray-500 ml-1">(930)</span>
+                                        </div>
+                                        <div class="text-lg font-bold">
+                                            <span class="text-gray-400 line-through mr-1 text-sm">90,00 €</span>
+                                            <span class="text-green-600">60,00 €</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                                        <button
+                                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-full">Iscriviti
+                                            Ora</button>
+                                        <button
+                                            class="flex-1 border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-full">Dettagli</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Card 3 -->
+                        <div class="swiper-slide flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 ">
+                                <figure class="w-full overflow-hidden">
+                                    <img src="/image/Image (3).png" alt="Corso 3"
+                                        class="w-full  object-cover transition-transform duration-300 hover:scale-105">
+                                </figure>
+
+                                <div class="p-5">
+                                    <h2 class="text-xl font-bold text-gray-900 mb-2">Corso Antincendio</h2>
+                                    <p class="text-sm text-gray-600 mb-4 h-16 overflow-hidden">
+                                        Impara le norme fondamentali per la prevenzione e gestione degli incendi in
+                                        azienda...
+                                    </p>
+
+                                    <div
+                                        class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 space-y-2 md:space-y-0">
+                                        <div class="flex items-center text-sm">
+                                            <span class="text-yellow-400 mr-1">★★★<span
+                                                    class="text-gray-300">★★</span></span>
+                                            <span class="text-gray-600 font-semibold">3.8</span>
+                                            <span class="text-gray-500 ml-1">(2.540)</span>
+                                        </div>
+                                        <div class="text-lg font-bold">
+                                            <span class="text-gray-400 line-through mr-1 text-sm">120,00 €</span>
+                                            <span class="text-green-600">80,00 €</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                                        <button
+                                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-full">Iscriviti
+                                            Ora</button>
+                                        <button
+                                            class="flex-1 border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-full">Dettagli</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="swiper-slide flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 ">
+                                <figure class="w-full overflow-hidden">
+                                    <img src="/image/Image (4).png" alt="Corso 4"
+                                        class="w-full  object-cover transition-transform duration-300 hover:scale-105">
+                                </figure>
+                                <div class="p-5">
+                                    <h2 class="text-xl font-bold text-gray-900 mb-2">Corso Primo Soccorso</h2>
+                                    <p class="text-sm text-gray-600 mb-4 h-16 overflow-hidden">
+                                        Tecniche pratiche e teoriche per la gestione del primo soccorso aziendale...
+                                    </p>
+
+                                    <div
+                                        class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 space-y-2 md:space-y-0">
+                                        <div class="flex items-center text-sm">
+                                            <span class="text-yellow-400 mr-1">★★★★<span
+                                                    class="text-gray-300">★</span></span>
+                                            <span class="text-gray-600 font-semibold">4.5</span>
+                                            <span class="text-gray-500 ml-1">(4.820)</span>
+                                        </div>
+                                        <div class="text-lg font-bold">
+                                            <span class="text-gray-400 line-through mr-1 text-sm">100,00 €</span>
+                                            <span class="text-green-600">75,00 €</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                                        <button
+                                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-full">Iscriviti
+                                            Ora</button>
+                                        <button
+                                            class="flex-1 border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-full">Dettagli</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="swiper-slide flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
+                                <figure class="w-full overflow-hidden">
+                                    <img src="/image/Image (2).png" alt="Corso 5"
+                                        class="w-full  object-cover transition-transform duration-300 hover:scale-105">
+                                </figure>
+                                <div class="p-5">
+                                    <h2 class="text-xl font-bold text-gray-900 mb-2">Corso Rischio Elettrico</h2>
+                                    <p class="text-sm text-gray-600 mb-4 h-16 overflow-hidden">
+                                        Corso per la sicurezza e prevenzione dei rischi legati agli impianti
+                                        elettrici...
+                                    </p>
+
+                                    <div
+                                        class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 space-y-2 md:space-y-0">
+                                        <div class="flex items-center text-sm">
+                                            <span class="text-yellow-400 mr-1">★★★★<span
+                                                    class="text-gray-300">★</span></span>
+                                            <span class="text-gray-600 font-semibold">4.2</span>
+                                            <span class="text-gray-500 ml-1">(1.230)</span>
+                                        </div>
+                                        <div class="text-lg font-bold">
+                                            <span class="text-gray-400 line-through mr-1 text-sm">140,00 €</span>
+                                            <span class="text-green-600">99,00 €</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                                        <button
+                                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-full">Iscriviti
+                                            Ora</button>
+                                        <button
+                                            class="flex-1 border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-full">Dettagli</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="swiper-slide flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
+                                <figure class="w-full overflow-hidden">
+                                    <img src="/image/Image (3).png" alt="Corso 6"
+                                        class="w-full  object-cover transition-transform duration-300 hover:scale-105">
+                                </figure>
+                                <div class="p-5">
+                                    <h2 class="text-xl font-bold text-gray-900 mb-2">Corso DPI</h2>
+                                    <p class="text-sm text-gray-600 mb-4 h-16 overflow-hidden">
+                                        Formazione sull’uso corretto dei Dispositivi di Protezione Individuale...
+                                    </p>
+
+                                    <div
+                                        class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 space-y-2 md:space-y-0">
+                                        <div class="flex items-center text-sm">
+                                            <span class="text-yellow-400 mr-1">★★★<span
+                                                    class="text-gray-300">★★</span></span>
+                                            <span class="text-gray-600 font-semibold">3.9</span>
+                                            <span class="text-gray-500 ml-1">(930)</span>
+                                        </div>
+                                        <div class="text-lg font-bold">
+                                            <span class="text-gray-400 line-through mr-1 text-sm">90,00 €</span>
+                                            <span class="text-green-600">60,00 €</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                                        <button
+                                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-full">Iscriviti
+                                            Ora</button>
+                                        <button
+                                            class="flex-1 border border-gray-300 hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-full">Dettagli</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+    </section>
+
+
+    <!-- blog section -->
+    <section class="ultime py-2">
+        <div class="container mx-auto px-4">
+            <div class=" mx-auto">
+                <h2 class="text-2xl font-bold mb-6 text-center lg:text-left">
+                    Ultime notizie da UnoSicurezza
+                </h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Left -->
+                    <div class="space-y-8 lg:space-y-12">
+                        <!-- Card 1 -->
+                        <div class="bg-white rounded-2xl overflow-hidden flex flex-col lg:flex-row">
+                            <img src="/image/Image (5).png" alt="News 1" class="w-full lg:w-1/3 h-auto object-cover">
+                            <div class="p-5 flex flex-col justify-center lg:w-2/3">
+                                <p class="text-sm text-green-500 font-medium">November 16, 2015</p>
+                                <h3 class="text-lg font-semibold mt-1">Three Pillars of User Delight</h3>
+                                <p class="text-sm text-gray-600 mt-2">
+                                    Delight can be experienced viscerally, behaviourally, and reflectively. A great
+                                    design is …
+                                </p>
+                                <div class="mt-3 flex flex-wrap gap-2">
+                                    <span
+                                        class="px-3 py-1 text-xs font-medium text-pink-600 bg-pink-100 rounded-full">Research</span>
+                                    <span
+                                        class="px-3 py-1 text-xs font-medium text-sky-600 bg-sky-100 rounded-full">Soft
+                                        skills</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="bg-white rounded-2xl overflow-hidden flex flex-col lg:flex-row">
+                            <img src="/image/Image (6).png" alt="News 2" class="w-full lg:w-1/3 h-auto object-cover">
+                            <div class="p-5 flex flex-col justify-center lg:w-2/3">
+                                <p class="text-sm text-green-500 font-medium">November 16, 2015</p>
+                                <h3 class="text-lg font-semibold mt-1">Three Pillars of User Delight</h3>
+                                <p class="text-sm text-gray-600 mt-2">
+                                    Delight can be experienced viscerally, behaviourally, and reflectively. A great
+                                    design is …
+                                </p>
+                                <div class="mt-3 flex flex-wrap gap-2">
+                                    <span
+                                        class="px-3 py-1 text-xs font-medium text-pink-600 bg-pink-100 rounded-full">Research</span>
+                                    <span
+                                        class="px-3 py-1 text-xs font-medium text-sky-600 bg-sky-100 rounded-full">Soft
+                                        skills</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right -->
+                    <div class="bg-white rounded-2xl overflow-hidden flex flex-col h-full">
+                        <img src="/image/Image (7).png" alt="News 3" class="w-full h-auto object-cover">
+                        <div class="p-6 flex flex-col justify-center">
+                            <p class="text-sm text-green-500 font-medium">November 16, 2015</p>
+                            <h3 class="text-xl font-semibold mt-1">Agile Development Projects and Usability</h3>
+                            <p class="text-sm text-gray-600 mt-2">
+                                Agile methods aim to overcome usability barriers in traditional development, but post
+                                new threats to user experience quality.
+                            </p>
+                            <div class="mt-3 flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 text-xs font-medium text-orange-600 bg-orange-100 rounded-full">Food
+                                    safety</span>
+                                <span class="px-3 py-1 text-xs font-medium text-blue-600 bg-blue-100 rounded-full">CFP
+                                    courses</span>
+                                <span
+                                    class="px-3 py-1 text-xs font-medium text-pink-600 bg-pink-100 rounded-full">Developments</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+  <!-- Feedback Section -->
+<section class="py-16 relative mb-16">
+  <!-- Background Shape -->
+  <div class="absolute hidden lg:block top-6 right-6 lg:w-2/5 xl:w-2/6 h-[600px] bg-emerald-300 rounded-md -z-10"></div>
+
+    <div class="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+    
+    <!-- Left side - Feedback Form -->
+    <div>
+      <h2 class="text-2xl font-bold mb-6 text-center lg:text-left">
+        Condividi la tua recensione con noi
+      </h2>
+      <p class="text-gray-500 mb-6 text-sm">
+        Compila il modulo per condividere la tua esperienza.
+        La tua recensione sarà visibile dopo l’approvazione.
+      </p>
+
+      <!-- Name Input -->
+      <div class="mb-5">
+        <input type="text" placeholder="Nome *"
+          class="w-full border border-gray-200 rounded-md px-4 py-2 focus:ring-2 focus:ring-emerald-400 outline-none text-gray-700" />
+      </div>
+
+      <!-- Feedback Rating -->
+      <div class="mb-4">
+        <h3 class="font-bold text-gray-700">Feedback sulla sessione</h3>
+        <p class="text-sm text-gray-500 mb-2">Valuta la tua esperienza qui sotto</p>
+        <div class="flex items-center gap-2 text-yellow-400 text-xl">
+          ★ ★ ★ ★ ☆
+        </div>
+        <p class="text-gray-500 text-sm mt-1">4/5 stars</p>
+      </div>
+
+      <!-- Comment Box -->
+      <div class="mb-5">
+        <textarea placeholder="Lasci un commento"
+          class="w-full border border-gray-200 rounded-md px-4 py-2 h-28 focus:ring-2 focus:ring-emerald-400 outline-none text-gray-700"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button
+        class="bg-emerald-500 hover:bg-emerald-600 transition-all text-white font-medium px-10 py-2 rounded-full">
+        Invia
+      </button>
+    </div>
+
+    <!-- Right side - Map -->
+    <div class="w-full h-[400px] lg:h-[450px]">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58410.527410856565!2d90.37265036477285!3d23.795191254347444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c70e90bb671d%3A0x7eab77d0896252c0!2sBanani%20Super%20Market!5e0!3m2!1sen!2sbd!4v1759225962151!5m2!1sen!2sbd"
+        class="w-full h-full rounded-md border-0"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-8 md:py-12">
+  <div class="container mx-auto px-4">
+    <!-- Top Section: Logo + Link Columns -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mb-8">
+      
+      <!-- Logo Column -->
+      <div class="col-span-2 md:col-span-3 lg:col-span-1 flex justify-center lg:justify-start">
+        <a href="#" class="flex flex-col items-center lg:items-start mb-6">
+          <img src="/image/shamim.png" alt="UnoSicurezza Logo Footer" class="h-24 md:h-28 lg:h-32 w-auto mb-4">
+        </a>
+      </div>
+
+      <!-- Prodotto Column -->
+      <div>
+        <h3 class="font-bold text-white mb-3 md:mb-4 text-sm md:text-base">Prodotto</h3>
+        <ul class="space-y-2 md:space-y-3 text-gray-400 text-sm">
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Panoramica</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Caratteristiche</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Soluzioni</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Esercitazione</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Prezzi</a></li>
+        </ul>
+      </div>
+
+      <!-- Azienda Column -->
+      <div>
+        <h3 class="font-bold text-white mb-3 md:mb-4 text-sm md:text-base">Azienda</h3>
+        <ul class="space-y-2 md:space-y-3 text-gray-400 text-sm">
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Chi siamo</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Corso</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Notizia</a></li>
+        </ul>
+      </div>
+
+      <!-- Sociale Column -->
+      <div>
+        <h3 class="font-bold text-white mb-3 md:mb-4 text-sm md:text-base">Sociale</h3>
+        <ul class="space-y-2 md:space-y-3 text-gray-400 text-sm">
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Twitter</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">LinkedIn</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Facebook</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Instagram</a></li>
+        </ul>
+      </div>
+
+      <!-- Legale Column -->
+      <div>
+        <h3 class="font-bold text-white mb-3 md:mb-4 text-sm md:text-base">Legale</h3>
+        <ul class="space-y-2 md:space-y-3 text-gray-400 text-sm">
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Termini</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Privacy</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Biscotti</a></li>
+          <li><a href="#" class="hover:text-emerald-400 transition-colors">Contatto</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Section: Copyright + App Downloads -->
+    <div class="flex flex-col md:flex-row justify-between items-center border-t border-gray-700 pt-6 mt-6 gap-4">
+      <p class="text-gray-400 text-sm text-center md:text-left">© 2022 UnoSicurezza. All rights reserved.</p>
+      
+      <div class="flex flex-row gap-4 items-center">
+        <a href="#" class="transition transform hover:scale-105" aria-label="Download on Google Play">
+          <img src="image/Google Play.png" alt="Get it on Google Play" class="h-12 w-auto">
+        </a>
+        <a href="#" class="transition transform hover:scale-105" aria-label="Download on App Store">
+          <img src="image/App Store.png" alt="Download on the App Store" class="h-12 w-auto">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+    <!-- js link -->
+    <script src="app.js" type="module"></script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import 'swiper/css';
+
+
+
+
+
+
+.swiper-pagination {
+    position: relative !important;
+    bottom: 0 !important;
+    margin-top: 30px !important;
+}
+
+.swiper-pagination-bullet {
+    background: #7dd3b1 !important;
+    opacity: 0.3;
+    /* width: 50px !important;
+            height: 16px !important; */
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 1 !important;
+    background: #7dd3b1 !important;
+}
+
+.swiper-pagination-bullet-active {
+    width: 30px !important;
+    border-radius:20% !important;
+    height: 6px !important;
+}
